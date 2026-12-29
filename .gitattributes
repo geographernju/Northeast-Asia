@@ -1,0 +1,2 @@
+data/large[[:space:]]scale/06_Moisture_transport/ERA5_column.nc filter=lfs diff=lfs merge=lfs -text
+data/O/5.[[:space:]]Global_Precip_d18O.nc filter=lfs diff=lfs merge=lfs -text
